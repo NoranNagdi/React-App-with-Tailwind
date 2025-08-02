@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-main-color: #1abc9c;
+  --color-second-color: #2c3e50;
+  --font-display: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+@layer utilities {
+  .container {
+    margin: auto;
+    width: 80%;
+    line-height: 1.2;
+  }
+  .icon-container {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid white;
+  }
+  .active {
+    background-color: var(--color-main-color);
+    border-radius: 10px;
+    padding: 10px 10px;
+    color: white;
+  }
+  input {
+    outline: 0;
+    border-bottom: 1px solid #dee2e6;
+    width: 100%;
+    min-height: 35px;
+  }
+}
+@layer base {
+  h1 {
+    font-size: 40px;
+    font-weight: bold;
+  }
+  h2 {
+    font-size: 30px;
+    font-weight: 600;
+  }
+  p {
+    font-size: 16px;
+  }
+}
+
+@layer components {
+  .floatingLabel {
+    left: 0;
+    color: var(--color-main-color);
+    transition: 0.5s all;
+    position: absolute;
+  }
+}
